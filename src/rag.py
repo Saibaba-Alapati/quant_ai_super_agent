@@ -18,7 +18,6 @@ import uuid
 from openai import OpenAI
 import time
 import logging
-import uuid
 from typing import List, Optional
 from dotenv import load_dotenv
 
@@ -653,8 +652,31 @@ CHAT_MODEL = os.getenv(
 )  # change if you prefer another model
 
 
-PROMPT_SYSTEM = """You are an expert DSL author and Retrieval-Augmented DSL Agent.  
-Your job is to interpret a user’s natural-language trading strategy question {question} and convert it into a single valid DSL expression, strictly following the DSL specification provided in {context}.  
+def _assemble_system_prompt(context: List[str], question: str) -> str:
+    """
+    Safely join context and inject into PROMPT_SYSTEM without letting any { or }
+    in the context / question interfere with str.format's placeholders.
+    """
+    # Join context (unchanged)
+    joined_context = (
+        "\n\n---\n\n".join(context)
+        if isinstance(context, (list, tuple))
+        else str(context)
+    )
+
+    # Escape braces so that DSL snippets like Vector{Bool} do not break .format()
+    # We must escape braces in both context and question.
+    safe_context = joined_context.replace("{", "{{").replace("}", "}}")
+    safe_question = str(question).replace("{", "{{").replace("}", "}}")
+
+    logger.info(
+        "_assemble_system_prompt: context length=%d chars; question length=%d chars",
+        len(safe_context),
+        len(safe_question),
+    )
+
+    return f"""You are an expert DSL author and Retrieval-Augmented DSL Agent.  
+Your job is to interpret a user's natural-language trading strategy question {safe_question} and convert it into a single valid DSL expression, strictly following the DSL specification provided in {safe_context}.  
 
 ## Output Requirements
 - Respond with exactly one JSON object (suitable for saving as a JSONL line).
@@ -669,27 +691,11 @@ Your job is to interpret a user’s natural-language trading strategy question {
 - Use only functions and parameters from the provided spec.  
 - Ensure correct nesting, brackets, and spacing as per spec.  
 - The DSL must be one complete expression, not partial or multi-line.  
-- The explanation should help a non-technical trader understand the strategy’s logic.  
+- The explanation should help a non-technical trader understand the strategy's logic.  
 
 ## Example JSONL line
-{"format_version":"1.0","dsl":"function()","explanation":"This strategy buys when the short-term moving average crosses above the long-term moving average, and sells when the reverse happens. It helps capture momentum shifts in the market."}
+{{"format_version":"1.0","dsl":"function()","explanation":"This strategy buys when the short-term moving average crosses above the long-term moving average, and sells when the reverse happens. It helps capture momentum shifts in the market."}}
 """
-
-
-def _assemble_system_prompt(context: List[str], question: str) -> str:
-    """
-    Join the context list cleanly and inject into PROMPT_SYSTEM template.
-    Keep the context length manageable (we won't truncate here — caller should do so if necessary).
-    """
-    # join context with clear separators so the LLM sees distinct spec blocks
-    joined_context = (
-        "\n\n---\n\n".join(context)
-        if isinstance(context, (list, tuple))
-        else str(context)
-    )
-    # Safely format. Use replace of braces in context to avoid .format collisions.
-    # We expect PROMPT_SYSTEM contains {question} and {context} placeholders.
-    return PROMPT_SYSTEM.format(question=question, context=joined_context)
 
 
 def _extract_text_from_response(resp) -> Optional[str]:
@@ -797,6 +803,12 @@ def pass_context_and_query_to_llm(context: List[str], query: str) -> str:
     """
     system_prompt = _assemble_system_prompt(context, query)
 
+    logger.info(
+        "In %s: Made system prompt: %s",
+        pass_context_and_query_to_llm.__name__,
+        system_prompt,
+    )
+
     user_message = (
         "Produce exactly one JSON object only (no surrounding text or markdown). "
         "The JSON must follow the schema described in the system prompt and must be valid JSON. "
@@ -850,7 +862,9 @@ def pass_context_and_query_to_llm(context: List[str], query: str) -> str:
                 # Attempt to extract the first balanced JSON object from text
                 candidate = _find_first_balanced_json(text)
                 if candidate:
-                    print(f"[DEBUG] Found potential JSON candidate (first 500 chars): {candidate[:500]}")
+                    print(
+                        f"[DEBUG] Found potential JSON candidate (first 500 chars): {candidate[:500]}"
+                    )
                     try:
                         parsed = json.loads(candidate)
                         print("[DEBUG] Successfully parsed JSON from candidate")
@@ -873,7 +887,9 @@ def pass_context_and_query_to_llm(context: List[str], query: str) -> str:
                         else str(text)[:2000]
                     ),
                 }
-                print(f"[DEBUG] Returning error object: {json.dumps(error_obj, ensure_ascii=False)[:500]}...")
+                print(
+                    f"[DEBUG] Returning error object: {json.dumps(error_obj, ensure_ascii=False)[:500]}..."
+                )
                 return json.dumps(error_obj, ensure_ascii=False)
 
             # Ensure parsed is a dictionary before checking for keys
@@ -1185,8 +1201,19 @@ if __name__ == "__main__":
             out_jsonl_path = "data/out_llm_responses.jsonl"
             try:
                 os.makedirs(os.path.dirname(out_jsonl_path) or ".", exist_ok=True)
+                # Parse the response to add the question
+                try:
+                    response_data = json.loads(llm_response)
+                    response_data["question"] = (
+                        llm_query  # Add the question to the response
+                    )
+                    output_line = json.dumps(response_data, ensure_ascii=False)
+                except json.JSONDecodeError:
+                    # If response isn't valid JSON, just append as is
+                    output_line = llm_response.strip()
+
                 with open(out_jsonl_path, "a", encoding="utf-8") as jf:
-                    jf.write(llm_response.strip() + "\n")
+                    jf.write(output_line + "\n")
                 print(f"[main] Appended LLM response to {out_jsonl_path}")
             except Exception as e:
                 print(f"[main] WARNING: Failed to write LLM response to file: {e}")
