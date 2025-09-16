@@ -1,0 +1,1455 @@
+question
+How should I tune the alignment rules for this scanner?
+Is combining a 5-period cross-above with absolute volume 20000.00 a good filter?
+Should I require extreme high and low conditions simultaneously on 1H?
+Why combine a 20-day high close with a 1.50× volume surge?
+Does a SMA cross-under with low relative volume indicate reliable weakness?
+Is price up 10% plus either volume spike or 10-period high a clean short-term breakout rule?
+Why use a 0.97 scaled close downwards with an absolute volume floor?
+Can comparing SMA now to scaled prior SMA plus high volume be used as a trend confirmation?
+Does tying day-high equality to a price cap provide useful signal pruning?
+Why combine a scaled prior-volume floor with a small close decay requirement?
+How effective is EMA(50) crossover with a relative volume multiplier confirmation?
+Is requiring an engulfing pattern plus a high above 150.00 reasonable?
+Why pair a scaled close floor with an absolute volume minimum?
+Is daily SMA(200) cross-under with non-zero volume a robust sell signal?
+Does offsetting current close by 0.50 then comparing to prior close make sense with low volume?
+Should I require a 5-period new high plus either a 1.30× volume spike or a Doji confirmation?
+Is combining an absolute volume floor with a small close drop effective for fatigue detection?
+Why check ATR trailing stop indicator positive together with a slight close decay vs recent minima?
+Is VWAP crossover with 10% increased volume a strong intraday signal?
+Does combining a hammer candle with a 2% close increase filter false positives?
+Is using a 1.30 volume spike and 5% price rise together reliable?
+Should I combine a 5% hourly drop with high volume?
+Does a 10-day high plus 20% volume uplift indicate breakout strength?
+Is an EMA cross above with low relative volume significant?
+Why require both 2% higher high and 2% lower low on 4H?
+Is a 14-day low with big volume a strong mean-reversion signal?
+Does SMA cross-under plus 10% volume increase confirm weakness?
+Combine big 1H volume with a 4% close drop — useful?
+Should piercing-line at highs >250 be treated as a reversal?
+Would a 0.5% decayed close plus absolute volume filter detect weakness?
+Why add 1.00 to current close then require lower volume?
+Does equality to 30-day max plus 5% higher volume indicate true breakout?
+Combine VWAP crossover with two-bar high above 1200 — good filter?
+Is a 10% 30Min fall with 40% volume spike a strong sell indicator?
+Why require scaled prior volume >50k together with new 6-period high?
+Valid to combine SMA100 cross-under and non-zero volume on 4H?
+Is a 7% 5Min rise plus engulfing pattern a strong micro breakout?
+Does a new 50-day low with huge volume signal capitulation?
+Why chain trivial constants with a large-price check?
+Is ATR trailing stop positive with close ≤0.98× recent min a valid trigger?
+Is EMA(8) cross above with 60% volume spike robust intraday?
+Does a 1% daily decay with million-volume indicate distribution?
+Is a 3-period high with 25% lower volume suspect?
+Why add 0.25 to close but require no Doji?
+Is VWAP cross-under plus 40k volume meaningful?
+Use 3% 4H rise while ensuring Harami absent?
+Is big 6% 30Min drop despite high >800 contradictory?
+Is a 5-period low with 80% volume spike a meaningful event?
+Does range >2.50 and volume >30k signal intrabar volatility?
+Combine daily SMA cross above with day-high equality — good confirmation?
+Does scaled 1H close ≤ recent minima plus high volume indicate pressure?
+Doji with 40% lower volume — is that indecision?
+KVO positive and 2% close rise — reliable momentum?
+EMA50 cross-under plus dark cloud cover — strong reversal?
+Short timeframe high above 75 with fresh 3-period close max — tradeable?
+Compare prior day close <95% of day-before prior with high prior volume — significance?
+When scaled prior close equals 100 and current close >101 — what it means?
+2H price up 4% on lower volume — is that weak rally?
+7-period high but current close ≤0.99× recent min — contradictory?
+EMA9 cross above plus hammer — bullish?
+Is 3% lower 4H low with 50% volume spike extreme?
+Daily Doji plus 2% higher close — what to expect?
+MACD positive and new 5-period max — momentum confirmation?
+Scaled 10Min close ≤ prior close and new 6-period low — entry for reversal?
+EMA21 cross-under with 25% volume spike on 5Min — scalp signal?
+Scaled prior 1H close >950 and day-high equality — interpret?
+12-day high with 25% lower volume — false breakout risk?
+15Min 15% rise plus engulfing — strong micro breakout?
+Lower 30Min low with very high intrabar highs — mixed signals?
+Constants multiplication truth plus 1H price >1100 — sanity check?
+EMA34 4H cross above with high volume — trend start?
+Slight decay with PiercingLine absent — conservative filter?
+Daily two-bar high >2000 and new 3-day close max — momentum?
+Current 1H close equals previous and high current volume — what to infer?
+SMA50 cross-under with dark cloud cover on 15Min — strong short?
+Why add 0.75 to close but require low volume?
+4H new 4-period low with 40% volume spike — capitulation?
+30Min 8% close rise plus engulfing — strong breakout?
+Daily low 10% below prior with 800k volume — major move?
+Harami detected but close at 5-period high — mixed signal?
+EMA5 cross above with 50% larger volume on 5Min — scalping trigger?
+Slight 1.5% decay with very high recent highs — how to read?
+MACD positive with lower volume — divergence sign?
+New 2-period close max with 2× volume — flash breakout?
+SMA20 cross-under with no PiercingLine — straightforward weakness?
+Giant 4H volume and 7% close drop — crash signal?
+Doji plus 3% rise on 15Min — ambiguous bullishness?
+30Min low 5% below prior while highs exceed 1000 — volatility study?
+Current close offset and fresh 4-period max — continuation filter?
+Constant multiplication check and daily price threshold — trivial + filter?
+EMA13 cross above and 20% volume lift on 1H — trend signal?
+Slight 5Min decay with no hammer — bearish filter?
+Daily two-bar high >2500 and 2-day close max — strong upward pressure?
+1H close 2% above prior with high volume — breakout confirmation?
+Huge SMA200 cross-under with dark cloud cover on 15Min — extreme bearish?
+Add 1.5 to close and require extremely low volume — filter for false breakouts?
+10-day low with 2× volume — panic event?
+15Min range >5.00 with 60k volume — major intrabar move?
+Daily SMA21 cross above and day-high equality — breakout confirmation?
+4% 1H decay with 400k volume — distribution evidence?
+Daily Doji with half volume — indecision on low activity?
+KVO positive with 6% 30Min rise — strong micro momentum?
+EMA34 cross-under on 10Min with no PiercingLine — raw weakness?
+Very large 4H volume and 10% drop — trending crash?
+Harami plus 4% rise on 15Min — mixed?
+30Min low 8% lower while highs >1500 — heavy volatility detection?
+Current close+2 > prior and new 4-period max — momentum signal?
+Constant arithmetic ~0.99 and daily >2000 — sanity example?
+EMA21 cross above and 50% volume increase on 1H — strong trend sign?
+Tiny 3% decay on 5Min with no hammer — bearish micro filter?
+Two-day highs >3000 and new 2-day close max — strong breakout?
+1H close 5% above prior and high volume — reliable breakout?
+SMA100 cross-under with DarkCloudCover on 15Min — major short cue?
+Add 3 to current close but require tiny volume — trap detection?
+20-day low with 2.5× volume — exceptional event?
+15Min range >10 and volume >120k — flash move detection?
+Daily SMA34 cross above and day-high equality — sustained breakout?
+8% 1H decay with 1.2M volume — major distribution?
+Doji with 75% drop in volume — extreme indecision?
+KVO positive and 10% hourly rise — strong rally?
+EMA13 cross-under on 5Min with no PiercingLine — clear sell?
+Huge 4H volume and 15% drop — crash confirmation?
+Harami at 30Min with 6% rise — countertrend?
+15% daily low drop with 3M volume — market shock?
+Hourly Doji and 8% rise — paradoxical signal?
+Close +5 and new 2-period max — explosive micro move?
+4×0.25=1 constant check plus daily >5000 — format example?
+SMA89 daily cross above with day high equality — confirmation?
+20% hourly drop with 5M volume — systemic event?
+Doji with 90% volume drop — negligible activity?
+Daily KVO positive and 25% daily rise — massive momentum?
+EMA55 cross-under on 5Min with no PiercingLine — clear short?
+Very large 4H volume and 30% drop — liquidity crisis?
+Daily Harami and 50% jump — contradictory?
+40% daily low collapse with 10M volume — catastrophic move?
+Doji and 100% daily rise — impossible combination?
+1H close +10 > prior and it's a new 1-period max — immediate spike?
+Constant arithmetic 0.25 and daily >20000 — format test?
+SMA144 daily crossover with day high equality — long-term breakout?
+50% hourly collapse with 20M volume — systemic crash detection?
+Doji with effectively zero volume — illiquid doji?
+KVO positive and 10× daily rise — unrealistic but structural sample?
+EMA233 cross-under on 5Min with no PiercingLine — deep MA short?
+Extremely large 4H volume and 90% drop — catastrophic test?
+Harami and 100× daily rise — nonsense but format test?
+99% daily low collapse with 100M volume — stress testcase?
+Is a 10% volume bump with a 2% price rise reliable intraday?
+Does a 10% hourly drop with 25% higher volume indicate distribution?
+Is a 7-day high with 150k volume worth attention?
+EMA10 cross above with lower volume — what does that suggest?
+Should simultaneous small high up and low down be considered range expansion?
+30-day low with 75% volume increase — reversal or panic?
+SMA5 cross-under with a small volume bump — is this meaningful?
+High 1H volume plus small close drop — signal for weakening?
+Engulfing plus highs >180 — reliable reversal marker?
+A 0.5% decay with volume >8k — conservative sell filter?
+Close +0.75 with lower volume — breakout that lacks conviction?
+14-day high with modest volume uplift — breakout candidate?
+VWAP cross above with two-bar high >950 — intraday confirmation?
+7% 30Min fall with 30% volume spike — strong sell?
+Scaled prior volume >30k and 8-period high — breakout with background liquidity?
+4H SMA50 cross-under with non-zero volume — reliable sign of weakness?
+5% 5Min rise plus engulfing — valid scalp trigger?
+60-day low with high volume — is this capitulation?
+Trivial constant check combined with 1H price threshold — format test?
+ATR trailing stop positive and slight close decay vs min — conservative signal?
+EMA5 cross above with 25% volume lift on 10Min — scalp confirmation?
+Small daily decay with large volume — distribution sign?
+3-period high with lower volume — suspicious breakout?
+Close+0.25 with Doji absent — is this a valid small breakout?
+15Min VWAP cross-under with volume >22k — intraday sell signal?
+4H 2% rise with no Harami — cleaner breakout?
+"4% 30Min fall but highs >850 — mixed signal, how to treat?"
+5-period low with 40% volume spike — strong reversal clue?
+15Min range >1.5 and volume >25k — significant intrabar volatility?
+SMA34 daily crossover with day-high equality — meaningful breakout?
+Slight hourly decay with high volume — distributionary sign?
+Hourly Doji with 30% lower volume — low conviction indecision?
+KVO positive with 4% 15Min rise — momentum check?
+EMA20 cross-under and dark cloud cover on 30Min — bearish confirmation?
+Short timeframe high and new 3-period close max — scalp opportunity?
+Prior day close <98% of day-before prior with high prior volume — significance?
+When 1.20× prior close equals 120 and current >121 — edge condition?
+6% 2H rise on slightly lower volume — weak rally?
+7-period high but current close ≤0.995× recent min — conflicting?
+EMA8 cross above with Hammer on 15Min — bullish signal?
+2.5% 4H low drop with 20% volume spike — downside pressure?
+Daily Doji with 3% higher close — how to interpret?
+Short MACD positive and 5-period max — momentum support?
+2% 10Min decay with new 6-period low — potential reversal?
+EMA13 cross-under with 10% volume spike on 5Min — scalp short?
+Scaled prior 1H close >980 and day-high equality — signal?
+12-day high with 10% lower volume — false breakout risk?
+12% 15Min rise and engulfing — strong short-term breakout?
+6% low drop with highs >920 — volatile session marker?
+5-period low and 60% volume surge — likely reversal?
+Range >3.0 and volume >45k — large intrabar move?
+Daily SMA55 cross above and day-high equality — trend confirmation?
+2.5% hourly decay with heavy volume — distribution signal?
+Hourly Doji with 40% lower volume — indecisive low-volume bar?
+KVO positive with 3% 30Min rise — confirmation?
+EMA13 10Min cross-under and no PiercingLine — clear downside?
+Large 4H volume and 8% drop — significant weakness?
+Harami with 3% rise on 15Min — conflicting signals?
+8% low drop with highs >980 — volatile breakout area?
+Close +1.25 and new 4-period max — momentum micro breakout?
+Constant arithmetic ~0.99 plus daily >1100 — structural sample?
+EMA9 cross above and 10% volume increase on 1H — early trend sign?
+1% 5Min decay with no hammer — small bearish filter?
+Two-day highs >2100 with new 2-day close max — strong move?
+1% 1H close increase with high volume — breakout confirmation?
+SMA34 15Min cross-under with dark cloud cover — bearish confirmation?
+Close +2.5 and volume <3.5k — suspect breakout?
+10-day low with 90% volume surge — major reversal candidate?
+15Min range >6 and volume >70k — explosive intrabar move?
+SMA144 daily cross above with day-high equality — long-term breakout?
+10% hourly decay with 900k volume — strong distribution?
+Daily Doji with trivial volume — illiquid indecision?
+Daily KVO positive and 18% rise — strong momentum?
+EMA89 cross-under on 5Min with no PiercingLine — decisive short?
+4H volume >1.8M and 20% drop — large structural sell?
+Harami and 40% daily rise — contradictory heavy move?
+45% daily low collapse with 2.5M volume — extreme event?
+Doji with 50% daily rise — anomalous but formatted sample?
+1H close +12 > prior and new 1-period max — sudden spike?
+Constant multiplication ~0.56 plus daily >3500 — format test?
+SMA233 daily cross above and day-high equality — long-range breakout?
+60% hourly drop with 40M volume — systemic crash test?
+Doji with half-unit volume — extremely low liquidity case?
+KVO positive and 5× daily rise — extreme synthetic sample?
+EMA377 cross-under on 5Min — extraordinary long MA event?
+Huge 4H volume and 95% drop — stress-case generation?
+Harami and 200× daily rise — extreme format test?
+99.9% daily low collapse with 1B volume — pathological test?
+Doji with 1000× daily rise — format-extreme sample?
+Close +50 and new single-bar max — sudden spike detection?
+10×0.10=1 constant plus daily >100k — format/edge example?
+SMA377 daily cross above with day-high equality — extreme-long MA breakout?
+99% hourly drop with 100M volume — synthetic catastrophic case?
+Doji with near-zero volume — illiquid microcap case?
+Massive KVO positive and 50× daily rise — format-stress sample?
+EMA1597 cross-under on 5Min — absurd long MA test?
+1B 4H volume and 99.99% drop — pathological stress-case?
+Harami and 10k× daily rise — impossible but format test?
+0.001% daily low vs huge volume — extreme stress test?
+Doji and 100k× daily rise — synthetic format-extreme?
+Close +1000 and new single-bar max — huge spike example?
+Any advice on this one?
+Is this okay to use?
+Would you recommend this?
+Any tips?
+How should I think about this?
+Does this look reasonable?
+What do you think?
+Any general feedback?
+Is this too strict?
+Would this pass?
+Any thoughts?
+Does this make sense?
+Is this acceptable?
+Any guidance?
+Should I keep this?
+Is this too vague?
+Any suggestions?
+How would you tune this?
+Any quick thoughts?
+Does this look okay?
+What do you think about this?
+Would this be ok?
+Any high-level feedback?
+Is this reasonable?
+Would you use this?
+What's your opinion?
+Any general impression?
+Is this fine?
+Is this okay to try?
+Would you suggest anything?
+Any high-level thoughts?
+Would you tweak this?
+Is this too strong?
+Any caveats?
+Would you adjust this?
+Is this too vague?
+Any quick thought?
+Is this okay to run?
+Any general advice?
+Would that be risky?
+Would you change anything?
+Is this OK to deploy?
+Any simple suggestion?
+Would you refine this?
+Is this sensible?
+Would you run this live?
+Any hesitation?
+Does this seem okay?
+Any rough thoughts?
+Should I be careful with this?
+Is this overly complex?
+What would you change?
+Any quick advice?
+Would this be safe?
+Is this reasonable to test?
+Any simple tweak?
+Would you accept this?
+Would you keep this?
+Is this too weak?
+Any high-level comment?
+What would you improve?
+Would this be okay to use?
+Is this too extreme?
+Should I narrow parameters?
+Any small suggestions?
+What would you tweak?
+Would this be OK to test?
+Any quick tweaks?
+Does this seem fine?
+Any short comment?
+Would you run this?
+Is this acceptable?
+Any brief take?
+Is this okay to proceed?
+Any small changes?
+Would you refine it?
+Any overall thought?
+Would you simplify this?
+Is this too many conditions?
+Is this okay to test?
+Any red flags?
+Would this cause problems?
+Any issues here?
+Do you see any problems?
+Any final thoughts?
+Is this broadly reasonable?
+Would you accept this approach?
+Any small suggestions?
+Would you run this overnight?
+Any last thoughts?
+Would you keep this as-is?
+Any quick recommendation?
+Do you have a quick opinion?
+Any short answer?
+Is this too picky?
+Any quick note?
+Should I avoid this?
+Any pithy feedback?
+Any quick verdict?
+Any feasible change?
+Any short comment?
+Any instant reaction?
+Any instant thought?
+Would you proceed?
+Any short feedback?
+Do you like this?
+Any final comment?
+Would you tweak it?
+Is this okay for a filter?
+Any last advice?
+Would you A/B test this?
+Is this worth testing live?
+Any quick final thought?
+Would you change parameters?
+Is it okay to include sanity-check constants?
+Should micro-volume and no Doji be used as a filter?
+Any thoughts on 2H EMA34 cross with volume confirm?
+Why add a constant to recent max before comparing?
+Is scaling the prior bar more useful than scaling current?
+When would a zero-valued old close be expected?
+Combine VWAP>EMA and slight close decay — why?
+Why require Engulfing and explicitly no Harami?
+Is a weekly SMA20 cross-under with big volume meaningful?
+Is checking extremes across 8H useful?
+When would nested arithmetic be helpful?
+How to use single-bar period max checks?
+Why pair ATR trailing stop >0 with short close decline?
+Should you include arithmetic-only training samples?
+Combine KVO positive and EMA cross — sensible?
+Dojis with tiny decay — how to interpret?
+Why bucket volume then min with a price offset?
+Open gapped >2% but close is period min — how read it?
+Piercing line plus SMA cross on 3H — reasonable?
+Why compare tiny period minima with scaled volume?
+Why mix non-consecutive highs with current close decay?
+Why scale EMA by 1.01 then compare to absolute close?
+Align daily low with 1H minima and next-1H rally — reasons?
+Why combine constant + scaled close and require no Doji?
+MACD positive with close above period min — why useful?
+Why include zero-product constants with a volume floor?
+Is 12H useful for swing signals?
+Dark cloud cover plus 3% daily dip — how to use?
+Why inspect 3-bar-ago volume combined with pattern?
+Why require scaled down current close less than prior while marking new 2-period max?
+VWAP positive but intrabar min below 10 — why include tiny absolute checks?
+5Min new min with 50% higher volume — reversal test?
+6H EMA13 cross with two-bar highs above 1400 — swing entry?
+PiercingLine but close is slightly lower — is this contradictory?
+Add constant 10 to daily close and require day-high equality — why?
+Why scale a fast EMA down slightly?
+Why mix trivial arithmetic with real volume checks?
+SMA8 cross-under with Harami — how to act?
+New 14-day max high but no Doji — is that stronger?
+Why pair small decay with doubled current volume vs prior?
+"When referencing multi-week nth candles, what to watch?"
+MACD positive and new 2-period close max — scalp candidate?
+Day low slightly below recent lows with volume >30% — interpretation?
+Harami on 5Min but both highs above 60 — mixed scale check?
+SMA5 cross-above but current volume 20% lower — do you trust it?
+Tiny price offset plus no Doji — reason?
+Why test tiny constant products near zero?
+EMA55 cross-under plus high recent volume — how to use it?
+Absolute price band extremes — why include them?
+New 1-period low with KVO positive — paradox?
+Scale EMA and require 2% close rise — why both?
+PiercingLine with 50% more volume — good reversal sign?
+Why compare non-adjacent closes with tiny volume?
+Daily SMA10 break with day-high match — clean breakout?
+Half-price drop intrabar with huge volume — how to treat?
+Approximate constant multiplication with price threshold — why?
+VWAP above fast EMA and no Doji — why useful?
+Weekly cross under SMA50 with volume — long-term risk?
+DarkCloudCover weekly with 10% drop — major reversal?
+Scaled current EMA vs prior EMA plus volume — why?
+Local volume max but price low — microcap handling?
+3H engulfing plus EMA cross — swing confirmation?
+High daily volume yet small close decay — what to infer?
+PiercingLine plus 2% hourly rise — confirm break?
+Tiny fractional low drop and volume>1 — why include near-equality cases?
+Is this hammer confirmed?
+Is engulfing plus fresh high reliable?
+Doji with low volume — trap?
+Dark cloud cover after SMA cross — how bearish?
+Piercing line with 3% follow-through — valid reversal?
+Harami but price declined — contradiction?
+EMA50 break with engulfing — strong?
+New 2-period close max plus big range — breakout or fakeout?
+4H engulfing with 50% volume spike — weighty signal?
+Daily hammer with 5% close up — is it reliable?
+15Min big move with engulfing — scalp?
+Multiple timeframe Doji — what does that imply?
+Harami but big daily drop — ignore?
+Piercing line on 5Min with high volume — enter?
+1H SMA100 cross and dark cloud cover — strong signal?
+Fresh high and immediate follow-through — keep?
+Engulfing but slight close decay — alarm?
+EMA34 break and Hammer on 4H — good for swing?
+Daily piercing + 10% close — significant?
+Harami with wide bar — how to treat?
+4H Doji on low volume — consolidation?
+Price >5% above two-bars-ago close with engulfing — strong breakout?
+Daily engulfing with 2× volume — tradeable?
+4H piercing + 3% follow-through — confirm?
+Harami but 3% drop — reject?
+Doji with volume surge — is it meaningful?
+30Min 8% jump with engulfing — enter long?
+Hammer on 30Min with 40% volume spike — high conviction?
+New 3-period close max but Doji — conflicted signal?
+Daily dark cloud with 8% drop — decisive?
+Piercing line with 6% micro rally — scalp-worthy?
+Engulfing on thin volume — ignore?
+10Min hammer plus small follow-through — subtle signal?
+30Min Doji with double volume — breakout imminent?
+4H cross above SMA200 plus engulfing — major trend change?
+Piercing line followed by slight drop — failed pattern?
+Harami yet price up 3% — how to reconcile?
+Weekly engulfing with 3× volume — major reversal?
+Daily Doji yet 2% up — unusual?
+New 3-period low and piercing line — reversal sign?
+Harami with lower high — bearish confirmation?
+Piercing line with 4% micro follow-through — good scalp?
+6H Doji with negligible volume — ignore?
+Engulfing and fresh 4-period max — breakout?
+Weekly Harami and 5% weekly up — what then?
+Hammer but small close drop — ignore hammer?
+Weekly piercing with high volume — structural reversal?
+Engulfing on falling volume — caution?
+1H new max but Doji — red flag?
+1H hammer with 1% up — early reversal?
+30Min Harami with 2% up — do we trust it?
+1H Doji with 50% volume spike — breakout likely?
+Is this hammer confirmed?
+Is engulfing plus fresh high reliable?
+Doji with low volume — trap?
+Dark cloud cover after SMA cross — how bearish?
+Piercing line with 3% follow-through — valid reversal?
+Harami but price declined — contradiction?
+EMA50 break with engulfing — strong?
+New 2-period close max plus big range — breakout or fakeout?
+4H engulfing with 50% volume spike — weighty signal?
+Daily hammer with 5% close up — is it reliable?
+15Min big move with engulfing — scalp?
+Multiple timeframe Doji — what does that imply?
+Harami but big daily drop — ignore?
+Piercing line on 5Min with high volume — enter?
+1H SMA100 cross and dark cloud cover — strong signal?
+Fresh high and immediate follow-through — keep?
+Engulfing but slight close decay — alarm?
+EMA34 break and Hammer on 4H — good for swing?
+Daily piercing + 10% close — significant?
+Harami with wide bar — how to treat?
+4H Doji on low volume — consolidation?
+Price >5% above two-bars-ago close with engulfing — strong breakout?
+Daily engulfing with 2× volume — tradeable?
+4H piercing + 3% follow-through — confirm?
+Harami but 3% drop — reject?
+Doji with volume surge — is it meaningful?
+30Min 8% jump with engulfing — enter long?
+Hammer on 30Min with 40% volume spike — high conviction?
+New 3-period close max but Doji — conflicted signal?
+Daily dark cloud with 8% drop — decisive?
+Piercing line with 6% micro rally — scalp-worthy?
+Engulfing on thin volume — ignore?
+10Min hammer plus small follow-through — subtle signal?
+30Min Doji with double volume — breakout imminent?
+4H cross above SMA200 plus engulfing — major trend change?
+Piercing line followed by slight drop — failed pattern?
+Harami yet price up 3% — how to reconcile?
+Weekly engulfing with 3× volume — major reversal?
+Daily Doji yet 2% up — unusual?
+New 3-period low and piercing line — reversal sign?
+Harami with lower high — bearish confirmation?
+Piercing line with 4% micro follow-through — good scalp?
+6H Doji with negligible volume — ignore?
+Engulfing and fresh 4-period max — breakout?
+Weekly Harami and 5% weekly up — what then?
+Hammer but small close drop — ignore hammer?
+Weekly piercing with high volume — structural reversal?
+Engulfing on falling volume — caution?
+1H new max but Doji — red flag?
+1H hammer with 1% up — early reversal?
+30Min Harami with 2% up — do we trust it?
+1H Doji with 50% volume spike — breakout likely?
+Engulfing + 3% follow-through — actionable?
+Doji with slight fade — watch or ignore?
+EMA34 cross under + dark cloud — strong bearish?
+1H hammer with 2% follow-through — enter?
+4H Piercing + 50% volume spike — strong?
+Harami with large range — ambiguous?
+Daily SMA50 break + engulfing — reliable trend shift?
+1H Doji with 40% volume spike — expect move?
+Fresh 3-period close max with big volume — play it?
+Engulfing but slight close decay — fail?
+30Min hammer with 60% higher volume — strong bounce?
+Daily Piercing + 8% follow-through — major?
+Daily Harami but 5% drop — ignore?
+4H EMA200 cross below + dark cloud — major bearish?
+Doji then 3% up — valid?
+1H engulfing + volume spike — enter?
+New 4-period low then Piercing — tradeable bounce?
+30Min Harami + 2% up — confirm?
+Daily hammer + 2× volume — reliable?
+5Min 7% jump + engulfing — scalp?
+4H Doji low volume — consolidation?
+New 2-hour max but huge bar — caution?
+2H engulfing on thin volume — skip?
+Piercing + 5% follow-through — enter?
+Harami but lower high — bearish?
+10Min Doji with 80% volume spike — big move next?
+6H SMA21 break with engulfing — swing entry?
+New mini low then 2% up — bounce?
+30Min hammer but slight follow-through drop — avoid?
+Weekly engulfing w/50% volume — major trend flip?
+Piercing + big range — trust?
+4H Harami + 4% up — take it?
+Weekly Doji on low volume — ignore?
+1H new 4-period max with 25% vol spike — playable?
+2H EMA89 cross under + dark cloud — strong short?
+Engulfing on falling volume — skepticism?
+5Min hammer + 1% up — micro reversal?
+Piercing then slight drop — false signal?
+Harami on thin volume — ignore?
+Doji then 4% up — contradictory?
+1H new 5-period low then Piercing — bounce?
+3H engulfing with volume surge — swing trade?
+12H SMA100 break + hammer — medium-term buy?
+Low-volume Doji — consolidation?
+Weekly harami + 10% up — major reversal?
+Piercing but slight fade — likely fail?
+Large-range 6H engulfing — too volatile?
+10Min new 2-period max + 50% vol — trade?
+2H hammer + 1% up — early trend?
+Daily Doji + 20% vol — big move coming?
+3H EMA55 cross under + dark cloud — swing short?
+Engulfing but volume down 30% — low faith?
+4H piercing + 6% follow-through — solid?
+10Min harami + 2% up — micro confirmation?
+6H Doji + low vol — low significance?
+New 3-period low + volume 30% up — capitulation?
+1H engulfing + new 5-period high — momentum?
+Piercing then 2% down — red flag?
+8H SMA34 break + hammer — mid-term entry?
+1H harami with double volume — paradox?
+Doji then 5% move — trustable?
+30Min engulfing + 75% vol — enter?
+New local high but close faded — fakeout?
+2H piercing + 4% follow-through — strong?
+Harami + lower high — bearish confirmation?
+Low-volume Doji on 5Min — ignore?
+Daily engulfing + 25% vol — medium confidence?
+10Min piercing + 50% volume — scalp?
+New 6-period low and then 3% up — quick reversal?
+Daily (24H) EMA cross under + dark cloud — major sign?
+30Min Harami with fresh max — odd combo?
+3H Doji + 10% vol — watch breakouts?
+Wide-bar 15Min engulfing — noisy?
+Single-bar high and 2% close up — quick trade?
+Weekly piercing + 2× vol — major reversal?
+2H harami + 4% drop — failed pattern?
+12H Doji + lower vol — likely rest?
+20Min engulfing with 18k volume — intraday play?
+New 2-period low then 4% up — strong bounce?
+9H EMA13 cross + hammer — midterm buy?
+6H piercing but volume down — weak?
+5Min harami + 60% vol — micro reversal?
+1H engulfing + 10% up — big breakout?
+7H doji + slight fade — ignore?
+2H new 3-period max + 40% vol — swing?
+3H piercing + 2% up — validate?
+Harami + lower high — bearish bias?
+10Min hammer + 2× vol — strong micro bounce?
+12H engulfing with 800k vol — tradeable swing?
+2H doji then 5% up — strong reversal?
+1H piercing w/ lower vol — skeptical?
+2H harami + 3% up — validated?
+Is this a double-top test?
+Is this forming a (left) shoulder pattern?
+Is this the head of a head-and-shoulders formation?
+Is this an ascending triangle base forming?
+Is this a descending triangle shape?
+Is this a breakout with a flag/pennant continuation?
+Bear flag / pennant breakout to downside?
+Is this a failed breakout (false break of a resistance rectangle)?
+Could this be a breakout from a bottoming range?
+Is this a breakout after a consolidation channel?
+Is this a tight rectangle / range day?
+Breakout from consolidation with heavy volume — valid breakout?
+Is this a capitulation bottom / exhaustion selling?
+Is this a small rounding bottom / micro cup pattern?
+Is this a failed retest of resistance?
+Breakout from an ascending wedge?
+Breakdown after wedge / rising support break?
+Long consolidation breakout but with low volume — suspect?
+Cup-like base breakout?
+Strong breakout out of micro consolidation (flag) — ok?
+Wide-range day forming a breakout bar of a rectangle?
+Breakout that closes at the session high with volume — prime breakout?
+Short lived breakout that still sits below MA20 — weak breakout?
+Downside capitulation but KVO positive — reversal soon?
+Three-bar stair-step breakout from a tight base?
+Possible head-and-shoulders top by peaks alignment?
+Inverse head-and-shoulders geometry on daily?
+Explosive breakout from a narrow wedge with heavy volume — strong?
+Breakdown from rectangle with volume — valid short?
+14-day breakout confirmed by VWAP > SMA50 and volume — robust?
+Fake breakout chopdown (price reached short-term high then dropped) — treat as fakeout?
+Price holding slightly above 15m VWAP — safe to treat as support?
+Close above recent lows but near EMA20 — is that a support confluence?
+Higher low with volume pickup — retest of short-term support?
+Is the ATR trailing stop acting as support and price still above recent lows?
+Close above EMA8 but still within 2.5 units of intraday low — is this a support band?
+MACD line positive while close sits at recent lows — support confirmed?
+New 20-day low but holding near daily VWAP — is it stable?
+Tight close-to-low range with slight volume increase — is support holding at micro level?
+KVO positive while close sits above 8H lows — support with accumulation?
+EMA(20) slightly above multi-period lows and price near EMA — support confluence?
+Close above 90% of ATR trailing stop and volume pickup — support holding?
+Either inside recent top region or above VWAP — defensive support criteria?
+Price above SMA/EMA(50) ratio and within 5 units of multi lows — support + trend?
+MACD positive on micro timeframe and close near bar-low — support holding?
+14-day low on heavy volume but KVO positive — capitulation with accumulation?
+Close slightly above 8-period lows but under EMA21 — limited support?
+VWAP > EMA50 and close near VWAP — strong intraday support?
+Close at least 0.5 above 12-period lows with volume >= 0.75× 2-bars-ago — stable support?
+ATR stop positive and close >= 95% of ATR stop — support via trailing stop?
+Price above EMA8 and above 6-period lows — short-term support cluster?
+4H MACD positive and close > 1% above 10-period lows — medium-term support with momentum?
+Close slightly below ZLEMA9 but still above 5-period lows — weak support?
+Daily close at 10-day high with VWAP > EMA50 but price within 3% of VWAP — breakout holding support?
+1H up move >0.5 with moderate bar range and volume pick-up — support-based continuation?
+"15Min close >= 0.99× EMA21, above 8-period lows, and volume up 15% — robust micro support?"
+5Min VWAP > EMA8 and close near VWAP — VWAP acting as dynamic support?
+If 10-period high-low > 5 units but close not above the band — support at top failing?
+Close between 0.98–1.04× EMA34 on 1H with absolute volume — is this a support corridor?
+Close > 1.02× recent lows but ≤ 1.02× EMA50 — support but still under long EMA?
+KVO positive and close > 1% above 10-period lows — accumulation support?
+4H close within ±5% of EMA100 — is the EMA acting as a broad support zone?
+Intraday close below day high but above day low by 0.5 — mid-session support range?
+1H close > 20-period lows and VWAP >= EMA34 — structural support?
+Daily MACD positive while daily close within 5% of 10-day lows — long-term support with bullish momentum?
+Close >= VWAP and tight bar range — micro VWAP support with low volatility?
+1H price > 2% above 6-period lows with 50% vol jump and positive KVO — strong support?
+Close near ATR trailing stop (≤1) and > 2% above 8-period lows — stop acting as tight support?
+Close within ±2.5 of EMA50 on 15Min — is that an EMA support band?
+30Min close near EMA9 with absolute volume — micro trend support?
+15Min close just above VWAP with volume uptick — hold as support?
+1H price slightly under EMA34 but above 12-period lows — is EMA a support band?
+New 30-day low but close >92% daily VWAP — is buying at support?
+30Min price 3% above recent lows with positive KVO — support+accumulation?
+5Min close slightly under EMA8 but strong absolute volume — short-term support?
+4H close within ±5% of EMA50 and slightly above — treat as support band?
+15Min close 2% above 4-period lows plus 25% vol spike — bounce off short support?
+1H VWAP above EMA21 and close near VWAP — is VWAP providing support?
+Price slightly above EMA9 with tight bar — consolidation on support?
+Daily close 5% above 14-day lows with positive KVO — strong base?
+1H close within ±2% of ATR trailing stop — is stop acting like support?
+15Min close >1% above 10-period lows but ≤ EMA21×1.03 — support but trend passive?
+5Min close >= VWAP with 40% vol surge — strong micro VWAP support?
+Daily close at 7-day high and near VWAP with volume pickup — breakout holding support?
+4H close within ±5% of EMA100 — is EMA100 functioning as a support zone?
+30Min price >2% above 8-period lows with positive KVO and absolute volume — is support strong?
+15Min close hugging EMA8 within tight band — is EMA8 support?
+Weekly low equals 20-week min but close near weekly VWAP and higher volume — long-term support test?
+1H close >4% above 5-period lows but ≤ EMA21×1.03 — bounce within trend?
+5Min close ≥0.98 VWAP with tight range and minimal volume threshold — micro support consolidation?
+Close ≥93% of ATR trailing stop with 30% vol jump — is ATR acting as support?
+30Min price slightly above multi lows but under VWAP — mixed support signals?
+"Daily close at 14-day high, near EMA50, with volume pickup — breakout supported by EMA?"
+1H close inside 5-period band — contained support/resistance?
+15Min close ≥0.99× EMA34 with absolute volume threshold — mid-range support?
+5Min close >2% above 8-period lows with MACD positive — short-term support+momentum?
+30Min close ≥0.99× VWAP but ≤ EMA21×1.03 — VWAP support inside trend?
+Daily close ≥95% ATR stop with big volume — strong trailing-stop support?
+Close inside 15Min band defined by EMA50 and 10-period lows — support corridor?
+1H close ≥0.995× VWAP and KVO positive — institutional support?
+30Min close at 5-period high but volume not much higher — weak breakout support?
+15Min price hugging EMA21 within 1% and 4% bounds with volume threshold — reliable support?
+Daily close 6% above 7-day lows with volume & MACD positive — strong base?
+4H close within EMA34×1.03 and >2% above 8-period lows with large volume — medium-term support?
+30Min close near VWAP within small band and sufficient volume — VWAP support?
+Daily 10-day low with close near EMA50 and KVO positive — resilient support?
+15Min close >1.5% above 6-period lows with tight bar range and volume pickup — stable short support?
+1H price near EMA13 with modest volume lift — short-term trend support?
+5Min close >3% above 4-period lows with positive MACD and volume threshold — momentum support?
+4H close near ATR stop and >3% above 10-period lows — robust trailing-stop support?
+15Min close ≥ VWAP and KVO positive — institutional micro support?
+Daily close at 5-day high and near VWAP but volume not large — is breakout questionable?
+"30Min price >2% above 8-period lows, ≤ EMA34×1.03, with volume threshold — moderate support?"
+Weekly low at 10-week min but close near weekly VWAP and weekly MACD positive — long-term support?
+5Min close hugging EMA3 with minimal band and liquidity — ultra-short support?
+1H close ≥0.985× VWAP with vol +20% and KVO positive — strong intraday support?
+15Min close confined inside 6-period band — is support intact?
+4H close in EMA21 band with absolute volume — medium support area?
+Daily 20-day high with close near VWAP and 35% vol jump — breakout with support?
+30Min close >4% above 10-period lows but ≤ EMA50×1.02 — elevated support with big liquidity?
+"15Min close near EMA9, >2% above 8-period lows with MACD positive — microtrend support?"
+"1H close ≥0.98× EMA34, >3% above 12-period lows, big absolute volume — robust support?"
+Short-term mean reversion: price 3% below EMA21 — revert?
+Micro breakout: close exceeds recent max by 1% — breakout play?
+Breakdown detection: close below 20-period low — alarm?
+VWAP breakout — price above VWAP by 1% — confirm?
+Use ATR trailing stop as dynamic support — price near stop?
+Momentum follow-through: current close > 2% above prior close — momentum check?
+Volume-confirmed swing breakout: 1H close at 5-period high with volume surge?
+Volume spike at a dip below EMA8 — fade or mean reversion?
+MACD-positive break — trend-follow signal?
+Liquidity sweep then KVO positive — false-break detection?
+Long-term breakout with 50% daily volume surge — strong trend?
+VWAP pullback to support: close <= VWAP and equals 3-period low?
+Gap-up micro with small range — momentum continuation?
+Nth-candle equality patterns — repeated price levels?
+Breakout inside longer-term trend band — enter with caution?
+High-volume daily drop — distribution or capitulation?
+EMA ribbon short squeeze: consecutive closes above EMA3?
+Weekly MACD-positive new multi-week high — structural trend shift?
+Sharp micro spike with small range — exhaustion vs genuine breakout?
+Upper wick rejection at day high — intraday reversal?
+Volume spike on micro-fade — liquidity sweep scenario?
+VWAP breakout with compact range — controlled breakout?
+False-break followed by Doji — trap detection?
+Large multi-hour breakout beyond EMA100 with volume — trend-confirmation trade?
+Long base local low with VWAP hold — base test?
+Price breakout while MACD negative — divergence breakout?
+Positive MACD but price near short lows — bullish divergence at support?
+10Min price clearing long EMA with heavy volume — trend-entry micro?
+Close near ATR stop but KVO positive — stop-supported accumulation?
+Price at 12-period max but without volume confirmation — weak breakout?
+Rapid two-bar micro ramp — momentum spike detection?
+Dip under EMA13 with large volume — accumulation or distribution?
+All-time/very-long breakout detection: daily close exceeds 50-day max?
+Sustained trading above short VWAP — trend confirmation?
+Fast 4% 1H drop but positive KVO — absorption at support?
+Day reaches 10-day high but close near EMA50 — intraday reversal potential?
+Price gap-out without volume — pump suspicion?
+Price above fast EMA but below medium EMA — short squeeze within pullback?
+Local bottom then 2% bounce on 5Min — quick mean reversion?
+VWAP and EMA double-confirm breakout on 1H — stronger signal?
+Price under multi lows but MACD positive — reverse divergence safety?
+Short-term daily triple close high + large volume — decisive breakout?
+Micro price above very-long EMA (50 on 5Min) with big volume — algo push?
+Close near a distant ATR stop while above 15-period lows — wide protective structure?
+Sustained 30Min at VWAP and equals 4-period high — steady VWAP trend?
+Deep dip under EMA8 with 2× volume — panic washout?
+Daily price breakout while MACD not yet positive — early breakout?
+Micro breakout that sits above micro-VWAP — resilient micro push?
+Close marginally above recent lows and KVO positive — slow accumulation?
+Mini push above very long EMA with volume doubling — institutional spike?
+High without MACD support — poor-quality breakout?
+Daily close well above VWAP with large volume — institutional breakout?
+Deep dip below 8-period lows but followed by hammer — shakeout then rejection?
+MACD-positive with hourly follow-through — momentum-sustained entry?
+VWAP dip but lows not breaking — stable support despite VWAP dip?
+Big range breakout without MACD support but heavy volume — mixed signal?
+Weekly 26-week high with 2× volume — structural breakout?
+Strong intrabar weakness under EMA8 with wide range — volatility-driven break?
+Price > EMA13 but little volume change — quiet breakouts?
+"1H VWAP breakout, new 3-period high and KVO positive — clean momentum breakout?"
+Shallow retest of 3-period lows with Doji — micro consolidation at support?
+4H strong breakout above EMA34 with 70% vol surge — solid swing entry?
+Sharp 6% drop on 30Min but MACD positive — suspicious absorption?
+Upper wick spike: hit period high but failed to close — rejection sign?
+Short EMA-confirmed micro breakout that equals 5-period high — scalp signal?
+Close at long-period low with high volume — major capitulation?
+"Hourly momentum breakout: new 8-period high, MACD+ and 50% vol — clean entry?"
+Very rapid micro breakout >6% with controlled range — strong micro impulse?
+Price below long EMA and large volume — trend reversal signal?
+Daily clearing EMA200 with heavy volume — major structural breakout?
+VWAP retest with hammer on 15Min — support retention?
+Large 3-bar ramp with tight recent bar — breakout impulse?
+Deep hourly violation of long lows with KVO positive — absorbing buying?
+Micro price clearing EMA21 with 80% vol spike — aggressive micro breakout?
+Daily low equals 5-day low with Doji — consolidation at support?
+Trend-following: Price crossing above EMA50 on 1H — start a trend trade?
+Is price above EMA100 on 4H a trend signal?
+Daily close above EMA200 — long-term trend confirmed?
+Micro trend follow: 15Min close crossing EMA8 — scalp entry?
+Use MACD > 0 on 1H to confirm trend-follow?
+Close above 1H VWAP — trend entry?
+30Min above EMA34 — trend continuation?
+4H cross above EMA50 — swing-trend entry?
+Daily new 10-day high — follow the trend?
+1H close 3% higher than previous close — momentum trend signal?
+30Min MACD > 0 for trend following?
+Daily close 2% above EMA50 — stronger trend?
+Weekly new 20-week high — follow the long-term trend?
+6H EMA21 crossover — mid-term trend entry?
+Close >1% above VWAP on 1H — trend confirmation?
+Reversal: 15Min price 2% below EMA21 — potential reversal?
+1H hammer with follow-through close — reversal entry?
+Doji then slight drop — bearish reversal possible?
+4H engulfing pattern — reversal of prior move?
+Daily close below 7-day lows — strong reversal down?
+1H cross below EMA50 — trend reversal?
+Price below ATR trailing stop — reversal confirmed?
+Range-bound: New short high but below longer EMA — range breakout false?
+Price confined inside 4-period high-low band — range bound entry?
+Breakout & Momentum: 1H new high with MACD positive — momentum entry?
+Breakout & Momentum: 30Min 5% jump with volume spike — follow momentum?
+Breakout & Momentum micro EMA cross + 2% follow-through — quick momentum scalp?
+4H MACD positive and 4H new high — momentum swing?
+Daily 7% gap up with 50% vol — breakout & momentum strategy?
+VWAP + MACD alignment for momentum entry on 1H?
+Pullback: price slightly below EMA21 but 2% above recent lows — pullback entry?
+Pullback micro: price above EMA8 but down from previous close — retracement in uptrend?
+Pullback: price dips under EMA34 while MACD positive — retracement in trend?
+Pullback within trend: 2% rise but still under EMA13 — wait or join?
+Volatility-based: wide bar with close near ATR stop — volatility-triggered entry?
+Volatility-based: bar range > 10% of ATR stop — volatility breakout?
+Volatility+volume: large 30Min range and vol spike — high-volatility move?
+Daily ATR-based protection: close within 5% of ATR stop — volatility-based risk filter?
+Volume-based: 2× micro volume with price +2% — volume momentum strategy?
+Volume-based: 1H new high with 50% vol increase — enter on volume confirmation?
+Volume-based: low volume at lows — thin market; avoid?
+Volume-based oscillator positive with breakout — entry?
+Volume-based VWAP dip with higher volume — accumulation test?
+Pattern-based: daily tight rectangle — range play?
+Pattern-based: 3-bar symmetric range — tradable rectangle?
+Pattern-based: rounding bottom candidate (long-term low then 3% up)?
+Pattern-based: possible double-top geometry on 1H?
+Pattern-based: possible double-bottom on 1H?
+Pattern-based: flag/pennant breakout on 15Min?
+Pattern-based: breakout from consolidation confirmed by daily volume?
+Pattern-based: engulfing plus momentum breakout on 30Min?
+Trend-following: 1H close crosses EMA21 — start trend trade?
+Long-term trend: 4H above EMA200 — trend bias?
+Trend breakout: daily close exceeds 50-day max — follow the trend?
+Trend reversal: hourly cross below EMA50 — flip to short?
+Reversal: 4H engulfing and follow-through down — enter short?
+Reversal: daily hammer with 3% follow-through — reliable long?
+Breakout: 15Min > recent max with tight range — clean breakout?
+False-break / shakeout: 30Min below lows on big volume then bounce?
+Momentum micro: 5Min close > VWAP by 1% — micro momentum long?
+Pullback: price under VWAP but 2% above multi lows — buy the pullback?
+Volatility breakout: 30Min wide-range with volume spike — volatility entry?
+Breakout+momentum: hourly 4% jump with MACD+ — momentum play?
+Volume-based liquidity sweep: huge micro-volume and slight price fade — liquidity hunt?
+Pattern equality: non-adjacent close equality — structural level?
+Trend-following daily: close > EMA50 by 3% with volume — swing entry?
+Reversal micro: dip under EMA34 then Doji — reversal candidate?
+Momentum micro: 15Min >10-period max by 5% with compact bar — clean momentum?
+Volatility control: close near ATR trailing stop — tighten risk?
+Micro momentum: above EMA8 and recent max — intraday momentum scalp?
+Reversal: daily below 10-day lows but KVO+ — buying absorption?
+VWAP+EMA confluence: price > VWAP but within EMA21 band — trend continuation?
+Reversal pattern: 1H Piercing + 2% follow-through — bullish reversal?
+Volatility: bar range >20% of ATR stop — volatility breakout?
+Volume-based VWAP test: close below VWAP on volume spike — absorption?
+Pattern: 20-day low then 4% bounce — rounding bottom candidate?
+Momentum swing: 1H 6% above recent max with absolute volume — swing entry?
+Reversal micro: deep dip under EMA8 then hammer — buy the wick?
+Momentum micro: positive MACD and 3% up close — momentum scalp?
+Long-term breakout: new 52-week high with volume — structural long?
+Micro flag breakout: 5Min > recent max with tight bar — quick entry?
+Reversal: daily under EMA50 but KVO positive — hidden buying?
+Confluence breakout: VWAP and EMA50 both cleared on 30Min — high confidence?
+Range-bound: retest of 5-period low with Doji — hold the range?
+Momentum but controlled: 1H +2% with modest range — clean momentum?
+Volume surge at new highs on 15Min — strong breakout volume?
+Mean reversion: deep 4% dip but MACD+ — buy the divergence?
+Ultra-short trend: consecutive closes above EMA3 — scalp trend?
+False daily breakout: new 10-day high but weak volume — avoid?
+Momentum breakout: 30Min +5% with MACD+ — strong momentum entry?
+VWAP washout then hammer + volume — buy the test?
+Long-term EMA confluence: 1H clears EMA89 with vol — swing trend play?
+Micro liquidity sweep below lows with KVO+ — buy the sweep?
+Explosive daily breakout: 8% + 2× volume — breakout momentum?
+Pullback: price near EMA21 but 4% above recent lows — safe pullback?
+Wick rejection at hourly high — bearish reversal?
+Volume spike + price lift on 30Min — volume-driven momentum?
+Micro panic: 3% micro drop with wide bar — avoid or fade?
+4H MACD+ coincident with multi-bar high — swing momentum entry?
+Daily proximity to wide ATR stop with volume — adjust sizing?
+Weekly reversal: 12-week low then 5% weekly bounce — structural reversal?
+Aggressive micro momentum: 8% micro jump with compact bar — high-probability micro move?
+Sweep then KVO+: 6% sweep below lows but KVO indicates buying — trap?
+Micro VWAP breakout with immediate follow-through — micro trend?
+15Min engulfing with 75% vol bump — pattern+volume reversal?
+Long intraday trend: 24-hour high on 1H — extended trend ride?
+Range-squeeze: price inside EMA50 band and >2% above 12-period lows — range trade?
+30Min MACD+ with breakout — momentum breakout trade?
+Panic micro: 2% drop with 3× volume — avoid or reverse?
+Daily VWAP clear + 6% above VWAP with 80% vol increase — institutional breakout?
+False-break top: hit multi-hour high then close below with volume — fade?
+Sustained micro breakout: 4% above 12-period max with compact bar — momentum persists?
+Daily oversold but MACD+ — mean reversion candidate?
+Micro clearing long EMA with absolute volume threshold — algo push detection?
+ATR-stop proximity + distance from lows — trailing-stop validation?
+Micro reversal: piercing line + 2% follow-through — scalp entry?
+Extended intraday breakout with MACD+ — follow multi-hour momentum?
+Deep VWAP washout to multi low — contrarian mean reversion?
+Daily fast-EMA gap + MACD+ — strong trend continuation?
+False-break with volume: new high but failure to close above — fade opportunity?
+Quick micro breakout >3% with tight bar — high-quality micro impulse?
+Sweep below long lows then Doji + KVO+ — contrarian signal?
+VWAP + EMA confluence on 15Min — robust intraday trend?
+Rapid micro retest of 3-period lows with 2× vol — create orderflow imbalance?
+Weekly breakout: new 12-week high with volume — position trade?
+Momentum: 5% 30Min move with MACD+ — follow momentum?
+Washout + hammer + volume on 15Min — high-probability reversal?
+Explosive 1H ramp: 10% above multi-high with 2× vol — ride or wait?
+Micro dip with KVO+ — absorption micro-signal?
+Confluence breakout: above EMA50 and recent max on 15Min — strong intraday breakout?
+Long washout then Doji + heavy daily volume — base-build?
+Triple-confluence: VWAP/EMA34/MACD aligned on 30Min — ultra-robust breakout?
+Extreme micro washout then hammer with huge volume — aggressive mean-revert?
+Daily clearing long EMA100 with big volume — trend resumption?
+VWAP deep dip but above multi lows — defensive accumulation?
+False micro-break: hit 5-bar high but close below — fade micro?
+Power breakout: 7% hourly move + MACD+ + vol spike — strong trade?
+ATR-stop proximity on micro timeframe but >3% above recent lows — stop-backed support?
+1H engulfing that also forms a new local high — strong reversal-to-trend?
+Confluence: VWAP above + EMA13 proximity + KVO+ on 30Min — strong institutional trend?
+Micro false breakout then Doji — wait for confirmation?
+Explosive daily: 10%+ daily gap with 2.5× volume — exceptional momentum?
+Wide-range pullback: under EMA34 but 4% above multi lows — structured pullback?
+Very strong micro volume + new 3-bar high — aggressive momentum entry?
+VWAP deep dip with KVO+ on 1H — contrarian accumulation?
+Major weekly breakout with MACD+ and vol — positional entry?
+Extreme micro breakout: 10% above 8-period max with compact bar — algo spike?
+Doji at 14-day low with vol — base signal?
+Micro breakout >4% with very narrow bar — focused impulse?
+Large 8% breakdown but KVO+ — potential double-bottom forming?
+30Min close crosses above EMA13 — trend entry?
+15Min cross below EMA8 — micro reversal or pullback?
+4H close 2% above EMA34 — medium-term trend strength?
+Daily close 2% below EMA20 — potential short-term weakness?
+1H equals 6-period high with 30% volume spike — momentum entry?
+Daily low equals 5-day low then 2% up — reversal sign?
+1H MACD positive — confirm trend entries?
+30Min close below 8-period low — breakdown candidate?
+5Min +1.5% with volume +50% — quick momentum scalp?
+Close near hourly ATR trailing stop — tighten risk?
+30Min Doji then slight drop — potential bearish bias?
+1H VWAP > EMA50 and close >= VWAP — institutional support?
+15Min deep washout with volume surge — possible trap?
+4H +3% with MACD positive — swing momentum?
+30Min breakout >2% with tight range — clean breakout candidate?
+Weekly low equals 8-week min then 4% up — base forming?
+Micro trend: above EMA21 and MACD+ on 5Min — short scalp?
+Daily blow-off low then hammer — reversal candidate?
+Sustained micro breakout with volume — follow momentum?
+ATR stop proximity with price > multi lows — stop-protected support?
+VWAP + EMA13 alignment on 1H — strong intraday trend?
+Micro sweep under lows with KVO+ — buy the sweep?
+4H +5% and equals 3-period high — strong swing continuation?
+VWAP dip + Doji + decent volume — neutral base or accumulation?
+Significant 30Min breakout >6% with compact bar — major intraday push?
+Daily MACD+ and new multi-day high — trend resume?
+15Min sharp drop 6% with 2× volume — panic or distribution?
+1H equals 12-period high and KVO+ — strong institutional momentum?
+Micro breakout >2% with narrow bar — high-quality micro impulse?
+Daily doji near wide ATR stop — base-likely?
+30Min clearing EMA50 with volume +60% — reliable breakout?
+Deep micro sell then hammer — aggressive mean reversion?
+1H big surge 7% with 2× volume — ride or manage risk?
+Micro VWAP washout with KVO+ — absorption micro-signal?
+Weekly 52-week high with MACD+ — structural long entry?
+Micro strong breakout >5% with tight bar — high-probability micro breakout?
+Daily deep under EMA34 but KVO positive — hidden support?
+30Min VWAP + multi-high breakout — institutional momentum?
+Short retest of 5-period low with Doji — wait for confirmation?
+Depth1 - Trend micro: Is the latest 15m close > prior 15m close?
+Depth1 - Quick check: Is 1H close 3% below previous?
+Depth1 - Is today a 20-day high?
+Depth1 - Has 30m close crossed above EMA50?
+Depth2 - Momentum+Volume: 15m price up + volume > 1.25× prior?
+Depth2 - Washout + Hammer on 1H — reversal candidate?
+Depth2 - MACD+ and 15m breakout >2% — momentum breakout?
+Depth2 - Close near daily ATR stop + daily volume surge — defensive filter?
+Depth3 - Breakout + (KVO positive OR big volume) on 30m — validated breakout?
+Depth3 - Deep dip below EMA8 AND (Hammer OR Doji) on 15m — mean-revert?
+Depth3 - 1H EMA34 crossover AND (price > 10-period max OR MACD+) — trend-confirmed entry?
+Depth3 - Daily > EMA50 by 2% AND (volume surge OR 5-day new high) — swing entry?
+Depth4 - (15m price+volume momentum) OR (30m engulfing AND (30m breakout OR MACD+)) — multi-scenario entry?
+Depth4 - (1H deep low + (hammer OR doji)) OR (KVO+ AND slight VWAP dip) — absorption/reversal composite?
+Depth4 - (4H EMA50 cross down + vol) OR (daily under EMA21 + bearish 1D pattern) — multi-timeframe reversal filter?
+Depth4 - ((30m breakout+MACD) OR (15m jump+huge vol)) AND (1H above EMA50 OR daily 10-day high) — multi-timeframe high-confidence signal?
+Depth4 - (15m VWAP>EMA21 AND (15m breakout OR 15m engulfing)) OR ((5m deep dip + hammer) AND (5m KVO+ OR 5m vol×2)) — hybrid institutional+micro absorption strategy?
+30m-ish breakout w/ (volume spike OR KVO+) — validated impulse?
+Deep 30m dip AND (hammer OR (doji + vol)) — mixed reversal signal?
+1H cross+breakout OR (MACD+ & vol) — multi-route trend entry?
+Micro VWAP above AND (micro follow-through OR (micro dip + piercing)) — micro hybrid entry?
+Daily new-high+VWAP OR daily low overshoot+KVO+ — long-term two-path setup?
+30m breakout + (vol OR MACD) AND (1H EMA50 > OR daily 7-day high) — deep nested high-confidence?
+Deep 15m EMA overshoot AND ((hammer + vol) OR (doji + KVO+)) — layered micro reversal?
+(4H EMA100 cross down + vol) OR (daily EMA21 fail + bearish pattern) — nested multi-timeframe bearish filter?
+((micro jump+vol) OR (micro engulfing+MACD)) AND (1H VWAP>EMA50 OR 1H new 12-period high) — micro+meso confluence?
+(30m deep dip + (doji OR hammer)) OR (KVO+ AND slight VWAP dip) — multi-branch absorption test?
+(1H price > EMA21+ (1H breakout OR MACD+)) AND ((15m price+vol) OR (15m engulfing+KVO+)) — multi TF confirmation nest?
+((4H EMA fail + (doji|hammer)) OR (4H MACD+ & vol)) AND (daily EMA50 separation OR weekly 12-wk high) — deep multi-level nested filter?
+(15m VWAP+ AND (15m follow-through OR 15m engulfing+vol)) OR ((5m dip+hammer) AND (5m KVO+ OR 5m vol×2)) — nested hybrid micro/institutional mix?
+(((30m breakout+MACD) OR (15m jump+huge vol)) AND (1H EMA50 separation OR daily 5-day high)) AND (1H vol OR 1H KVO+) — very deep nested confluence?
+(15m near ATR stop + (doji|hammer)) OR (5m +3% & MACD+) — volatility-protected reversal vs micro momentum?
+((1H VWAP>EMA50 & 1H breakout) OR (1H engulfing+vol)) AND ((15m price+vol) OR (5m dip+hammer)) — institutional+meso+micro mix?
+((30m +5% & (MACD+ OR vol)) OR (30m piercing+follow & (KVO+ OR vol))) AND (daily EMA50 separation) — nested momentum+pattern+daily-trend rule?
+(15m overshoot + reversal candle) AND (15m KVO+ OR 15m vol spike OR 1H EMA21 separation) — layered absorption plus meso trend?
+((micro jump+2×vol) OR (micro engulfing+MACD)) AND ((15m VWAP+ OR 15m recent high) OR (30m EMA34 fail + doji)) — layered micro→meso→meso-alt mix?
+(1H EMA34 separation & (MACD+ OR vol)) OR ((1H overshoot + candlestick reverse) AND (1H KVO+ OR vol)) — symmetric multi-branch mid-timeframe rule?
+((15m large breakout+MACD) AND (1H EMA50 OR daily 10-day high)) OR ((15m deep dip + reversal candle) AND (KVO+ OR vol)) — composite deep nested strategy?
+(30m VWAP>EMA34 + breakout) OR (30m engulfing+vol) AND (micro price+vol OR micro hammer after dip) — nested institutional→micro acceptance?
+Micro momentum: Is the latest 5m close > prior by 2%?
+Does 15m close sit 2% below EMA8 (fast-EMA dip)?
+Is today a 20-day closing high?
+30m close > VWAP and volume +25% — institutional-backed breakout?
+Has the hourly close crossed above EMA50?
+Micro overshoot under 6-bar low + Hammer — micro mean reversion?
+15m MACD positive AND breakout >3% — momentum trade?
+Daily close near ATR trailing stop + volume surge — stop-based support?
+30m breakout + (KVO+ or vol spike) — validated momentum?
+1H overshoot + Doji + KVO+ — mid-timeframe absorption?
+15m above EMA34 AND (recent multi-high or engulfing) — meso trend confirmation?
+((micro jump+2×vol) OR (micro piercing+MACD+)) AND 1H close≥VWAP — micro→meso confluence?
+Daily deep below EMA50 + hammer/doji — long-term reversal candidate?
+30m big breakout >5% + (MACD+ OR KVO+) — strong momentum breakout?
+Weekly new 26-wk high w/vol OR weekly washout + doji — position trade rules?
+15m above EMA8 AND ((15m follow-through+vol) OR 15m engulfing) — fast trend confirmation?
+30m near ATR stop + (hammer OR KVO+) — volatility-aware reversal?
+Micro either strong micro momentum or micro washout+doji — flexible micro strategy?
+1H close > VWAP by 2% AND (1H breakout OR MACD+) — hourly institution-backed momentum?
+Daily breakout (5d high + vol) OR daily hammer at 10-day low — swing trade signals?
+4H either strong MACD+ with EMA separation OR deep 4H washout+doji — multi-route swing?
+Very deep: (30m breakout+MACD AND (1H EMA50 OR daily 10d high)) OR (30m deep dip + reversal candle AND (KVO+ OR vol spike)) — high-confidence multi-tier rule?
+Ultra-fast micro: above EMA3 + (micro follow-through+vol OR engulfing) — aggressive scalp?
+1H near ATR stop + reversal candle — ATR-aware reversal?
+Either 15m VWAP>EMA21 + breakout OR 15m dip under EMA8 + hammer — institutional or micro entry?
+4H either clear positive separation + MACD OR deep 4H washout + doji — mid-term rules?
+((15m strong jump+vol) OR (30m engulfing+KVO+)) AND (1H VWAP> or daily 7d high) — nested micro→meso→macro filter?
+Daily below EMA200 + hammer/doji — very long-term reversal signal?
+Micro either micro momentum+MACD or micro washout+hammer — fast decision rules?
+1H price > EMA13 + (1H breakout OR 1H VWAP > EMA50) — hybrid hourly strategy?
+Weekly strong breakout with MACD OR weekly washout+doji — position-level confluence?
+(Large 15m breakout + MACD AND (1H EMA50 or daily 10d high)) OR (15m deep dip + reversal AND (KVO+ or vol)) — deep composite rule?
+Micro VWAP+ AND (micro jump+2×vol OR engulfing) — micro institutional hybrid?
+Either daily washout with candle reversal OR daily +5% with volume — two long-side paths?
+30m breakout with (MACD+ OR (KVO+ AND vol)) — combined momentum/volume filter?
+Weekly new high + weekly MACD+ + weekly volume uptick — position entry?
+Either 15m near ATR stop + reversal candle OR micro +4% with MACD+ — volatility-aware hybrid?
+1H either strong follow-through+MACD or deep washout + reversal pattern — hourly dual approach?
+30m VWAP+ AND (30m follow-through+vol OR engulfing) — institutional momentum hybrid?
+Daily deep washout + reversal candle + KVO+ — base-building signal?
+Micro either tight-range big jump OR piercing+volume — clean micro impulse or reversal?
+4H MACD+ AND (EMA100 separation OR multi-period high) — mid-term trend confluence?
+Either big 15m breakout+vol + 1H/daily trend OR 15m deep dip + reversal + (KVO+ OR vol) — flexible micro-to-higher TF system?
+1H VWAP+ & 1H breakout with (MACD+ OR daily 7d high) — hourly institutional momentum with macro confirmation?
+Micro deep dip then doji/hammer — quick repaint or absorption?
+30m either jump+KVO+ OR 30m multi-high + vol — double meso confirmation?
+Daily deep EMA34 overshoot + reversal candle + (KVO+ OR vol) — robust daily base sign?
+Micro >5% with narrow range + MACD+ — clean algospike detection?
+1H +6% vs 12-period high + (MACD+ or KVO+) — big-hour momentum filter?
+Weekly breakout + MACD+ + vol — long-term institutional breakout?
+Either 15m EMA21 separation + breakout/pattern OR 15m deep EMA8 dip + hammer + KVO+ — mixed micro/meso rules?
+Very deep: (30m large breakout+MACD AND (1H EMA50 OR daily 14d high)) OR (30m extreme dip + reversal candle AND (KVO+ OR vol×1.8)) — high-threshold rule?
+Micro momentum: Is the latest 5m close > previous close by 2%?
+Is the 15m close 2% below EMA8?
+Is today a 20-day closing high?
+30m close above VWAP with +25% volume — institutional breakout?
+Has hourly close crossed above EMA50?
+Micro overshoot below 6-bar low + hammer — mean reversion?
+15m MACD positive AND breakout >3% — momentum trade?
+Daily close near ATR trailing stop and +50% volume — stop-proximal activity?
+30m breakout + (KVO+ or vol spike) — validated momentum?
+1H overshoot + doji + KVO+ — mid-timeframe absorption?
+15m > EMA34 AND (multi-high or engulfing) — meso confirmation?
+((micro jump+2×vol) OR (micro piercing+MACD)) AND 1H≥VWAP — micro→meso confluence?
+Daily deep below EMA50 + hammer/doji — long-term reversal candidate?
+30m +5% breakout with (MACD+ OR KVO+) — strong momentum breakout?
+Weekly 26-week high w/vol OR weekly washout + doji — positional rules?
+15m above EMA8 AND ((follow-through+vol) OR engulfing) — fast trend confirmation?
+30m near ATR stop + (hammer OR KVO+) — volatility-aware reversal?
+Micro either momentum+MACD or micro washout+doji — flexible micro strategy?
+1H close > VWAP by 2% AND (1H breakout OR MACD+) — hourly institutional momentum?
+Daily breakout (5d high + vol) OR daily hammer at 10-day low — swing signals?
+4H MACD+ AND (EMA34 separation OR multi-high) OR 4H washout+doji — mid-term paths?
+(30m breakout+MACD & meso/macro confirmation) OR (30m deep dip + reversal + KVO/vol) — layered high-confidence rule?
+Ultra-fast micro: above EMA3 + (micro follow-through+vol OR engulfing) — aggressive scalp?
+1H near ATR stop + reversal candle — ATR-aware reversal?
+Either 15m VWAP>EMA21 + breakout OR 15m dip under EMA8 + hammer — institutional or micro entry?
+4H either EMA100 separation + MACD OR deep 4H washout + doji — mid-term rules?
+Either big 15m breakout+vol + 1H/daily trend OR 15m deep dip + reversal + (KVO+ OR vol) — flexible micro-to-higher TF system?
+(1H VWAP>EMA50 & 1H breakout) AND ((15m price+vol) OR (5m dip+hammer)) — institutional+meso+micro mix?
+30m either jump+KVO+ OR multi-high + vol — double meso confirmation?
+Daily deep EMA34 overshoot + reversal candle + (KVO+ OR vol) — robust daily base?
+Micro either tight-range big jump OR piercing+volume — clean micro impulse or reversal?
+4H MACD+ and (EMA100 separation or multi-period high) — mid-term confluence?
+Either large 15m breakout+vol & 1H/daily trend OR 15m deep dip+reversal & (KVO+ OR vol) — composite?
+Micro deep dip then doji/hammer — absorption or repaint?
+30m either jump+KVO+ OR multi-high + vol — meso confirmations?
+Daily below EMA200 + hammer/doji — very long-term reversal?
+Micro >6% with narrow range + MACD+ — clean algospike detection?
+1H +6% vs 12-period high + (MACD+ or KVO+) — big-hour momentum?
+Weekly new high + MACD+ + vol — position-level breakout?
+Either 15m EMA21 separation + breakout/pattern OR 15m deep EMA8 dip + hammer + KVO+ — mixed micro/meso?
+Very deep: (30m breakout+MACD & meso/macro confirmation) OR (30m extreme dip + reversal + KVO/vol) — high-threshold rule?
+Micro VWAP+ and (micro jump+2×vol OR engulfing) — micro institutional hybrid?
+Either daily washout with candle reversal OR daily +5% with volume — two long-side paths?
+30m breakout with (MACD+ OR (KVO+ AND vol)) — combined momentum/volume filter?
+Weekly new high + weekly MACD+ + weekly volume uptick — institutional breakout?
+Either 15m near ATR stop + reversal candle OR micro +4% with MACD+ — volatility-aware hybrid?
+1H either strong follow-through+MACD or deep washout+reversal pattern — hourly dual approach?
+30m VWAP+ AND (follow-through+vol OR engulfing) — institutional momentum hybrid?
+Daily deep washout + reversal candle + KVO+ — base-building signal?
+Micro >5% with narrow range + MACD+ — clean algospike detection?
+1H +6% vs 12-period high + (MACD+ or KVO+) — big-hour momentum filter?
+Weekly breakout + MACD+ + vol — long-term institutional confirmation?
+Either 15m EMA21 separation + breakout/pattern OR 15m deep EMA8 dip + hammer + KVO+ — mixed?
+Deep composite: (30m breakout+MACD & meso/macro confirmation) OR (30m extreme dip + reversal + KVO/vol) — high-threshold strategy?
+Micro VWAP+ and (micro jump+2×vol OR engulfing) — micro institutional hybrid?
+Either daily washout+reversal OR daily +5% with vol — two path long?
+30m breakout + (MACD+ OR (KVO+ AND vol)) — combined momentum/volume filter?
+Weekly new 12-week high with weekly MACD+ — long-term trend confirmation?
+Either 15m ATR-proximal reversal OR micro +4% with MACD+ — volatility-aware hybrid?
+1H either strong follow-through+MACD or deep washout+reversal pattern — hourly dual approach?
+30m VWAP+ AND (follow-through+vol OR engulfing) — institutional momentum?
+Daily deep washout + reversal candle + KVO+ — base building signal?
+Micro >5% with narrow range + MACD+ — clean algospike detection?
+1H +6% vs 12-period high + (MACD+ or KVO+) — hourly momentum filter?
+Weekly breakout + MACD+ + vol — position trade confirmation?
+Either 15m EMA21 separation + breakout OR 15m deep EMA8 dip + hammer + KVO+ — micro-to-meso mix?
+"Multi-timeframe trend-follow: daily, hourly and 15m alignment — do all agree?"
+Trend-follow with dynamic EMA selection: price separated from multiple EMAs — confirm?
+EMA ribbon expansion breakout: many EMAs fanned out and price above all?
+Cross-timeframe MACD confirmation: MACD positive on 4H and 1H — is momentum aligned?
+Momentum-scaled entries — price X% above k-period high and MACD+ on 15m?
+"EMA pullback continuation: 1H trend up, 15m pullback to EMA34 — resume?"
+VWAP trend-follow: 1H close above VWAP and VWAP above EMA50 — institutional trend?
+VWAP re-test continuation: breakout then retest with low variance on 15m — clean retest?
+Trend exhaustion detection: large move + narrow range + MACD divergence on 30m — exhaustion?
+Trend-follow with ATR-based trailing stop separation — price > ATR-trailing stop and up?
+Multi-EMA mean reversion (ribbon) — micro spike far above ribbon then revert?
+Momentum breakout with volume profile confirmation — high-volume 1H breakout?
+Time-of-day momentum filter: only trigger during a strong session segment (example 15m burst)?
+Trend-follow with volatility regime filter: require ATR below threshold and trend up?
+Trend-follow using adaptive-like MA: fast EMA above slow EMA and price above fast EMA?
+Directional bias from weekly trend with hourly entries — is weekly trend positive and hourly following?
+Momentum ladder entry: staged micro entries as momentum confirms across bars — first rung satisfied?
+Momentum break then retest on lower TF: 15m breakout then 5m retest — retest clean?
+Squeeze-release momentum: low ATR followed by 15m breakout — squeeze then release?
+Breakout with momentum persistence check: require X bars sustain above prior highs — persistent?
+Momentum paired with order-flow proxy: volume surge + MACD positive on 15m breakout?
+Momentum fade detection: micro spike then MACD divergence — fade candidate?
+Momentum mean-revert with range boundary: upper band failure then revert — contradictory tests?
+Trend-follow with KVO-supported accumulation: KVO positive on 1H and price uptick?
+Momentum continuation with candle-gap detection: avoid gap-fill if daily gap present?
+Multi-symbol relative momentum (scan): this sample checks single symbol; combined logic ranks top decile externally.
+Trend-follow with position-sizing cap based on ATR — entry only if ATR supports position-sizing limits?
+Momentum with time-decay exit: entry as momentum starts; exit planned after fixed time (execution-only).
+Momentum-confirmed breakout but only if not near ATR stop — is breakout clear of stop zones?
+"Multi-timeframe fractal breakout: nested higher-highs across TFs (15m,1h,4h) — do they align?"
+Momentum with VWAP + EMA confluence: VWAP above and EMA slope positive — confluence met?
+Momentum with Moving Average Convergence across multiple MAs: short MAs stacked bullish — is stack valid?
+Trend-follow with candle-volume confluence: engulfing pattern plus vol spike on 15m?
+Multi-timeframe MACD histogram persistence: positive on 1H and 4H — persistent momentum?
+Trend continuation only after cross above long-term period max (1H above 20h max and daily confirmation)?
+Momentum with trailing ATR stop only: entry allowed and ATR-only stop management?
+Momentum entries only after KVO flips positive on meso TF (1H KVO+ and rally)?
+Momentum breakouts but banned near weekly resistance — is breakout away from weekly resistance?
+Momentum combined with liquidity window: require vol > session avg and price up on 1H?
+Momentum + pattern hybrid: breakout + structural continuation candle on 15m?
+Pullback to 21-EMA mean reversion with hammer confirmation on 15m — mean reversion?
+Multi-EMA mean reversion: micro dip below short MA then buy above mid MA — two-EMA confirmation?
+Mean reversion to VWAP after large intraday spike — is price returning to VWAP?
+Overbought/oversold mean reversion using MACD as proxy (avoid RSI) — dip then MACD cross?
+Bollinger-like mean reversion: price near recent low and narrow ATR-scaled bar — revert?
+Mean reversion in low-vol regime: only trade if ATR low and KVO shows divergence/absorption?
+Pullback inside range revert to mid-range after retest with volume confirmation?
+Mean reversion with KVO-backed divergence — dip below EMA8 and KVO positive?
+Mean reversion with candle wick absorption: hammer plus volume on 15m dip?
+Multi-timeframe mean reversion: 1H overshoot then 5m doji reversal — multi-TF reversion?
+Reversion to moving average envelope: price outside envelope then re-enters — envelope check?
+Mean reversion with volume thinning: dip on low volume indicating non-distribution — revert?
+Reversion after failed breakout: engulfing pattern after a false breakout — re-entry?
+Mean reversion with trailing ATR-based stop below low — stop-aware reversion?
+Mean reversion using PeriodMin anchor: N-period low plus KVO shows absorption?
+Mean reversion paired with momentum capitulation: MACD down then cross back up on 5m?
+Mean reversion on range midline with confirmation candle: doji near mid-range?
+Mean reversion with discrete support level using NthCandle anchor — hammer at anchored support?
+Mean reversion only when weekly trend neutral — daily dip and micro indecision?
+Mean reversion with KVO/volume absorption: low then heavy volume on 15m — absorption present?
+Gap-fill mean reversion within session — does micro price move back into session open range?
+Mean reversion with z-score style normalization (placeholder) — compute using retriever/embedding aggregates externally.
+Mean reversion after news-window: only trade outside a news-induced high volume spike (example low-volume dip)?
+Mean reversion scaled by liquidity: only revert if volume floor met and dip present?
+Mean reversion to VWAP with candle confirmation: VWAP test and hammer?
+Mean reversion after momentum exhaustion: low ATR spike then doji indicating exhaustion?
+Mean reversion to EMA ribbon center: multiple small candles near ribbon center then reversal?
+Mean reversion with successive small candles: multiple tiny candles then trend flip?
+Mean reversion cross-timeframe confirmation: daily base + intraday pullback then 15m reversal?
+Mean reversion using down-by percentage thresholds (example -5% on micro TF) — is dip large enough?
+Mean reversion with inverted trend filter: only if longer TF is flat/neutral — is weekly trend neutral?
+Mean reversion with adaptive stop based on last N lows — uses N-period lows as stop anchors?
+Mean reversion using historical NthCandle anchor (historic support level) — anchored?
+Mean reversion triggered by divergence between price and MACD — divergence-based reversion?
+Mean reversion with KVO negative-to-positive flip on reversion bar — KVO flip present?
+Mean reversion inside volatility band (ATR envelope) — dip inside ATR envelope for safe reversion?
+Mean reversion using closing price percentile (close above period max percentile) — breakout reversion?
+Mean reversion only when DayHighLow distance within threshold — ensure compact daily range?
+Mean reversion with staged entries at several MA levels — entry at smaller overshoot then follow to larger MA?
+Mean reversion combining candle pattern + indicator confirmation — hammer/doji + MACD flip?
+Volume spike breakout: 1H volume ×2 and price +3% — breakout with volume?
+Volume divergence: price up but volume down on 15m — fade candidate?
+Volume-backed engulfing pattern: engulfing on 15m with volume ×1.5 — high conviction?
+Low-volume range breakout filter: require volume confirmation to accept range breakout?
+Volume profile high-bin breakout: current hour volume > recent max and price breakout?
+Volume-confirmed pullback: reversal candle supported by volume surge on 15m dip?
+Volume acceleration trend: increasing volume over k bars with price — trend confirmed?
+Volume-weighted mean reversion: price at VWAP but volume thin — mean reversion likely?
+KVO-based accumulation detection: KVO positive after dip implies accumulation?
+Volume-surge continuation: volume spike followed by subsequent follow-through on 15m?
+Volume heatmap proxy: multi-period volume ratios indicate cluster vs thinning — is move selectively volume-supported?
+Volume-based time-of-day bias: session volume concentration in the current hour?
+Volume-cluster breakout: sustained volume over multiple bars supports breakout?
+Volume gap detection: current hour volume > prior hour by X% and exceeds period max — major volume gap breakout?
+Volume selection with PeriodMax guard: avoid thin instruments; require current volume > historical max and absolute floor?
+Volume-backed reversal at multi-timeframe support: hammer on 15m with volume spike at support?
+Volume floor check: require volume above absolute threshold and relative spike?
+Volume + VWAP confluence: VWAP cross accompanied by volume spike on 15m?
+Volume-weighted mean reversion after false breakout: big volume washout with quick reversal?
+Volume-driven trend fade: price rising but volume falling — fade the trend?
+Volume + ATR filter: high volume but low ATR (suspicious move) — treat with caution?
+Volume-based pattern filter: only accept engulfing if accompanied by volume confirmation?
+KVO + MACD hybrid: volume oscillator positive and MACD positive on 15m — combined signal?
+Volume thinning as exit signal: exit when volume drops while price still rising?
+Volume-spike short entry: big volume surge but price fails to follow — short candidate?
+Volume-based trailing stop: adjust stop width by recent volume/ATR combination?
+Volume-confirmed multi-bar reversal: several bars of rising volume with reversal patterns across TFs?
+Volume-normalized returns: scale sizing by inverse recent volume externally; here we mark high absolute volume presence.
+Volume participation filter: require volume > period average × factor before entry?
+Volume anchor breakout: current volume > period max and price breakout — anchor breakout?
+ATR breakout: price moves > N × ATR on 30m — breakout by ATR threshold?
+Volatility contraction breakout: ATR low (low percentile) then breakout on 30m — squeeze breakout?
+Volatility mean reversion: price reverts after ATR spike (example 1H)?
+ATR-based position sizing — this DSL marks ATR presence; sizing computed externally as size ∝ 1/ATR.
+ATR trailing stops: set stop = entry − k×ATR and check proximity before entry?
+Volatility regime filter for strategy selection: pick different strategies depending on ATR band (example: ATR high → skip certain strategies).
+Range breakout when ATR low: small ATR then breakout is more reliable — breakout qualifies?
+Volatility-normalized momentum: momentum threshold normalized by ATR on 15m?
+Volatility breakout but require low preceding volatility window — ATR low then breakout?
+Volatility breakout with volume confirmation: big ATR move + vol spike on 15m?
+ATR gap protection: block trades near ATR-defined gaps (1H example) — gap detection?
+Volatility ramp entry: ATR increasing plus price breakout on 1H — ramp detected?
+Volatility compression + MACD trigger: squeeze then MACD positive — trade?
+Multi-timeframe ATR comparison: hour ATR > daily ATR threshold — short-term volatility higher than daily baseline?
+Volatility-based stop-loss ladder: deeper stops when ATR high — widen stop?
+"Volatility breakout only if not near major level (e.g., DayHighLow) — ensure breakout room?"
+Volatility-adjusted scaling on partial exits — scale out as ATR changes (example gating)?
+Volatility breakout with narrow-range filter: large breakout but compact bar — clean impulse?
+Volatility mean revert with KVO confirmation — ATR spike then KVO+ during reversion?
+Volatility throttling: no trades when ATR above threshold (example check)?
+Volatility-weighted trailing stop: stop = entry − ATR × factor scaling — rule presence check?
+Volatility breakout but require cross-timeframe agreement: 15m breakout + 1H follow-through?
+Volatility-of-volatility filter: smooth ATR across TFs to avoid whipsaws — is volatility-of-vol low?
+Volatility breakout using PeriodMax price excursion: price beyond period max by threshold?
+Statistical breakout from rolling max-min band: breakout beyond rolling band on 15m?
+Volatility breakout conditioned on session liquidity: breakout requires both micro vol spike and session liquidity?
+ATR gap detection using DayHighLow + @Subtract comparisons — detect anomalous price excursion?
+Volatility fade: big ATR spike followed by divergence signals exit — should we exit?
+Volatility adaptive MA selection: prefer wider MAs when ATR high — is wider MA selected?
+Multi-timeframe trend-follow: is daily trending strong (daily high alignment)?
+Trend-follow with dynamic EMA selection: hourly ZLEMA > 15m EMA8 and 15m follow-through?
+EMA ribbon expansion breakout: short EMA above long EMA and 15m cross?
+Cross-timeframe MACD confirmation: MACD positive on 4H and 1H?
+Momentum-scaled entry: 15m breakout >3% + MACD positive?
+EMA pullback continuation: price dips near EMA34 then resumes up with small follow-through?
+VWAP trend-follow: 1H close above VWAP and VWAP > VWAPMA?
+VWAP retest continuation: break above VWAP and price remains tight above VWAP?
+Trend exhaustion detection: big hourly move + narrow range + ATR comparison?
+Trend-follow with ATR trailing stop separation: daily breakout but not near ATR stop?
+Multi-EMA mean reversion: price far above ribbon (20-period max) but still within extreme band?
+Momentum breakout with volume-profile confirmation: hourly breakout with higher volume than recent high-volume bins?
+Time-of-day momentum filter: 15m jump+vol and intraday ATR relationship?
+Trend-follow with volatility regime filter: hourly EMA relative to daily EMA and follow-through?
+Trend-follow using adaptive MA (ZLEMA) and ATR regime (low ATR)?
+Directional bias from weekly trend with hourly entries: hourly breakout and 15m confirmation?
+Momentum ladder entry: micro follow-through + KVO+ and ATR sizing guard?
+Momentum break then retest: a 15m breakout cross above recent high plus 5m retest follow?
+Squeeze-release momentum: low ATR (squeeze) then 15m breakout >3%?
+Breakout with momentum persistence check: 15m sustain over 2 bars and daily 10d high?
+Momentum paired with order-flow proxy: micro price jump + large vol spike + KVO+?
+Momentum fade detection: big micro spike but MACD negative — fade candidate?
+Momentum mean-revert with range boundary: price breaches upper band but MACD negative?
+Trend-follow with KVO-supported accumulation: KVO+ and 30m breakout?
+Momentum with candle-gap detection: breakout but avoid gap-fill situations?
+Multi-symbol (conceptual): rank instruments that have daily strength and short-term follow — select top decile?
+Trend-follow with position-sizing cap based on ATR: 1H follow-through but ATR small enough to allow sizing?
+Momentum with time-decay exit: entry signaled by 5m jump then use time-decay exit (parameterized outside DSL)?
+Momentum-confirmed breakout but only if not near ATR stop?
+Multi-timeframe fractal breakout: nested new highs on 1H and 15m?
+Momentum with VWAP+EMA confluence: 15m breakout and VWAP above EMA21?
+Momentum with moving-average convergence across multiple MAs: MACD+ and ZLEMA>EMA?
+Trend-follow with candle-volume confluence: 15m breakout + engulfing pattern?
+Multi-timeframe MACD histogram persistence filter: 1H MACD histogram positive and 1H follow-through?
+Trend continuation only after cross above long-term period max and daily 7d high?
+Momentum with trailing ATR stop only (no fixed TP) — is micro momentum present and ATR acceptable?
+Momentum entries only after KVO flips positive on meso TF?
+Momentum breakouts banned near weekly resistance: 15m breakout but avoid being close to day high?
+Momentum combined with liquidity window: volume above recent max and 1H follow-through?
+Momentum + pattern hybrid: 15m engulfing + immediate follow-through?
+Pullback to EMA21 mean reversion with hammer confirmation?
+Multi-EMA mean reversion: micro closes below EMA3 but recovers above EMA8?
+Mean reversion to VWAP after large intraday spike: price below VWAP slightly and reverting?
+RSI mean reversion: 15m RSI < 30 and small close follow-up?
+Bollinger-like mean reversion using PeriodMin + ATR scaling?
+Mean reversion only in low-volatility regime: ATR stop low and doji?
+Pullback inside range revert to mid-range after re-test of EMA21 and hammer?
+Mean reversion with KVO-backed divergence: 15m new local low with KVO turning positive?
+Mean reversion with candle wick absorption: micro hammer at 4-bar low plus vol spike?
+Multi-timeframe mean reversion: 1H overshoot then 5m reversal confirmation?
+Reversion to moving average envelope using daily low anchor and hourly EMA confirmation?
+Mean reversion with volume thinning: dip on lower volume signals low participation dip?
+Reversion after failed breakout: price dipped under short support then doji+KVO+?
+Mean reversion with trailing ATR-based stop below low and daily vol spike?
+Mean reversion using PeriodMin anchor (weekly low then daily bounce)?
+Mean reversion paired with momentum capitulation: micro dip then MACD cross upward?
+Mean reversion on range midline: 30m new high with 5m local low — contrarian re-entry?
+Mean reversion with discrete support level: intraday bounce only if daily trend is positive?
+Mean reversion with volume absorption: 1H dip but KVO heavy positive?
+Gap-fill mean reversion within session: daily gap down yet forms hammer?
+Mean reversion with z-score style (conceptual) using PeriodMin/Max transforms — use rolling aggregates externally?
+Mean reversion after news-window: 1H dip with elevated volume (post-news absorption)?
+Mean reversion scaled by liquidity: dip but volume above recent max — institutional absorption reversion?
+Mean reversion to VWAP with candle pattern confirmation — price below VWAP and hammer forms?
+Mean reversion after momentum exhaustion (ATR low) plus doji?
+Mean reversion to EMA ribbon center: daily extreme low with KVO+ implies base building?
+Mean reversion with multiple successive small candles indicating reversal — micro doji cluster at local low?
+Mean reversion with cross-timeframe confirmation: daily base + intraday pullback bounce?
+Mean reversion using @DownBy style percentage thresholds: price down by X% vs prior bars?
+Mean reversion only when longer TF flat: 1H MACD negative (flat) and micro low?
+Mean reversion with adaptive stop based on last N lows — stop guard uses historical low anchors?
+Mean reversion using NthCandle anchor: historic support then intraday bounce?
+Mean reversion triggered by divergence between price and indicators (RSI oversold + MACD crossing)?
+Mean reversion with KVO negative-to-positive flip on the reversion bar?
+Mean reversion inside volatility band (ATR envelope) with small bounce?
+Mean reversion using percentile distribution (period min) and doji confirmation?
+Mean reversion only when DayHighLow distance within threshold — low-range dip then reversal?
+Mean reversion with staged entries at several moving-average levels?
+Mean reversion combining candlestick pattern + MACD confirmation?
+Volume spike breakout: current 5m volume > 2x previous bar?
+Volume divergence: price up but volume down — fade candidate?
+Volume-backed engulfing pattern: engulfing + volume spike?
+Low-volume range breakout filter: ensure breakout has volumetric confirmation vs recent max?
+Volume profile high-bin breakout (proxy): hourly breakout with volume above recent max?
+Volume-confirmed pullback: 30m hammer with volume spike — absorption?
+Volume acceleration trend: rising volume across bars with price moving up — trend confirmation?
+Volume-weighted mean reversion: price near VWAP but volume thinning — mean reversion likely?
+KVO-based accumulation detection: 1H local low with KVO positive suggests accumulation?
+Volume-surge continuation: micro volume spike + price follow-through — continuation entry?
+Volume heatmap proxy: multi-period volume ratio below recent max yet breakout — weak breakout?
+Volume-cluster breakout: sustained volume over multiple bars with price breakout?
+Volume gap detection: hour-over-hour large volume jump signals breakout?
+Volume selection with PeriodMax volume guard: require absolute volume above threshold?
+Volume-backed reversal at multi-timeframe support: 30m new high with volume backing?
+Volume floor check: only enter if volume > absolute floor?
+Volume + VWAP confluence: cross above VWAP plus volume spike?
+Volume-weighted mean reversion after false breakouts: price popped but volume is low — treat as false breakout?
+Volume-driven trend fade: large price move but failing volume suggests fade?
+Volume + ATR filter: very high volume with small ATR indicates suspicious move?
+Volume-based pattern filter: only accept engulfing patterns when volume confirms?
+KVO + MACD hybrid: KVO positive and price crossing a short rolling max?
+Volume thinning as exit signal: exit if volume decays even though price continues?
+Volume-spike short entry: huge volume but price fails to advance — short the exhaustion?
+Volume-based trailing stop: widen stop if volume increases and ATR rises?
+Volume-confirmed multi-bar reversal: several bars of rising volume ending in doji?
+Volume-normalized returns: scale sizing by inverse recent volume — detect elevated volume + price weakness?
+Volume participation filter: only enter if volume > historical period avg × factor?
+Volume anchor breakout: today's volume > 20-day max + daily breakout?
+ATR breakout: current close advance larger than a fraction of ATR?
+Volatility contraction breakout: low ATR on 1H then breakout next bar?
+Volatility mean reversion: big price move relative to ATR then mean reversion candidate?
+ATR-based position sizing (note): use ATR externally to choose trade size; DSL gates are price momentum.
+ATR trailing stops: entry only if ATR trailing stop allows a reasonably sized stop distance?
+Volatility ramp entry: ATR increasing then breakout — choose volatility breakout strategy?
+Volatility compression + MACD trigger: low ATR then MACD positive?
+Multi-timeframe ATR comparison: hourly ATR > daily ATR threshold and hourly breakout?
+Volatility-based stop-loss ladder: entry only when ATR small enough to use laddered stops?
+Volatility throttling: only trade when ATR below threshold?
+Volatility-adjusted scaling: higher certainty when ATR small and breakout present?
+Volatility breakout with candle narrow-range filter: large close yet narrow candle relative to ATR?
+Volatility mean revert with KVO confirm: KVO+ while ATR below threshold?
+Volatility throttling: do not trade if ATR too high; here ATR must be ≤ 1.5?
+Volatility-weighted trailing stop: wider stop when ATR larger than baseline?
+Volatility breakout but require cross-timeframe agreement: hourly ATR > daily ATR and hourly breakout?
+Volatility breakout using period max price excursion and vol confirmation?
+Statistical breakout using rolling max-min band: breakout past normalized band with vol?
+Volatility breakout conditioned on session liquidity: breakout only if session volume not excessively low?
+Volatility breakout with candle narrow-range filter (again) — prefer compact impulses relative to ATR?
+Classic chart pattern recognition: Head & Shoulders on 1H with current dip under shoulder low?
+Flag and pennant breakout detection: breakout from small consolidation after big move?
+Rectangle range break/retest system: breakout above range high and price holds?
+Cup-and-handle candidate: day-level cup+handle pattern and breakout above the measured handle?
+Double-top detection with confirmation: top identified and break below neckline?
+Rising wedge close-failure reversal: rising wedge pattern that breaks down?
+Falling wedge bullish reversal detection: wedge pattern with breakout to upside?
+Breakout with retest into structural level: breakout above short range and price holds above new support?
+Structural support/resistance using PeriodMax/Min anchors: price above day high proximity and new multi-bar high?
+Multi-swing fractal detection: new fractal highs relative to neighbors?
+Break-and-hold vs break-and-fade classifier: breakout with high vol and hold vs fade (requires multi-bar persistence)?
+Pattern-confirmed momentum: pattern breakout only accepted if above VWAP?
+Consolidation breakout only if above VWAP: rectangle break with VWAP alignment?
+Pattern-based partial entries: enter on breakout then add on retest?
+Structural level flip detection: resistance turned support via period maxima?
+Support consolidation detection: many candles near level with low vol?
+Pattern breakdown with KVO + volume confirmation?
+Pattern failure detection: trap pattern resolved opposite expected direction?
+Channel mean-reversion: price near channel top triggers short?
+Structural breakout filtered by weekly trend: daily 7-day high required to allow 1H breakout?
+Breakout with orderflow proxy: vol at breakout > period max indicates stronger breakout?
+Hybrid momentum + mean-reversion ensemble: breakout accepted if ATR low and momentum strong?
